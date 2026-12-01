@@ -29,6 +29,14 @@ La entrega es una por pareja. Si hay tiempo, podéis intercambiar los papeles de
 
 Para una conexión puntual con ID y contraseña temporal puede no ser necesario crear una cuenta. Si la versión instalada pide iniciar sesión o el profesor lo indica:
 
+!!!warning "Iniciar sesión con el navegador"
+    En el siguiente paso se indica que crees una cuenta de Teamviewer
+    utilizando la aplicación Teamviewer. Lo vamos a hacer de forma diferente.
+
+    Entra en [la web de inicio de sesión de teamviewer](https://account.teamviewer.com/) y **crea tu cuenta en el navegador (firefox o chrome)**. 
+
+    Y después, inicia sesión en la aplicación de TeamViewer.
+
 1. Usad únicamente la cuenta del instituto, la que termina en `@iesamachado.org`. No uséis una cuenta personal ni la opción de iniciar sesión con Google.
 ---
 ![Iniciar sesión](teamviewer-images/image8.png)
